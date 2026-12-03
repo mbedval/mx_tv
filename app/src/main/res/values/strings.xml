@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MX TV</string>
+    <string name="standby_title">MX TV STANDBY</string>
+    <string name="standby_subtitle">Streaming is switched off. Press OK on your remote to turn on.</string>
+    <string name="press_ok_to_power">Press [OK] to Turn ON</string>
+    <string name="press_ok_to_off">[OK] Turn Off</string>
+    <string name="channel_up_down">▲/▼ Change Channel</string>
+    <string name="category_left_right">◀/▶ Change Category</string>
+    <string name="tuning">Tuning Channel…</string>
+    <string name="stream_error">Channel stream currently unavailable. Retrying or switch channel.</string>
+    <string name="standby_subtitle_mobile">Streaming is switched off. Tap anywhere to turn on.</string>
+    <string name="tap_to_power">Tap Screen to Turn ON</string>
+    <string name="mobile_gesture_hint">Swipe ▲/▼ Channel  •  Swipe ◀/▶ Category  •  Tap Screen: Controls</string>
+    <string name="tv_error_hint">Press ▲/▼ to switch channel • ◀/▶ to switch category</string>
+    <string name="mobile_error_hint">Swipe ▲/▼ for channel • ◀/▶ for category • Tap to retry</string>
+</resources>

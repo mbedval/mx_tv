@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tv_bg">#FF0A0C0F</color>
+    <color name="tv_card_bg">#80141820</color>
+    <color name="tv_banner_bg">#CC0E131C</color>
+    <color name="tv_banner_stroke">#3300E676</color>
+    <color name="tv_accent">#00E676</color>
+    <color name="tv_accent_soft">#2600E676</color>
+    <color name="tv_accent_gold">#FFC107</color>
+    <color name="tv_led_red">#FF1744</color>
+    <color name="tv_led_green">#00E676</color>
+    <color name="tv_text_primary">#F5F5F7</color>
+    <color name="tv_text_secondary">#90A4AE</color>
+    <color name="tv_text_muted">#607D8B</color>
+    <color name="tv_tab_active">#00E676</color>
+    <color name="tv_tab_inactive">#455A64</color>
+</resources>

@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for TV -->
+    <style name="Theme.MXTV.Fullscreen" parent="Theme.MaterialComponents.NoActionBar">
+        <!-- Status bar and navigation bar setup for full TV canvas -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowBackground">@color/tv_bg</item>
+        <item name="android:colorBackground">@color/tv_bg</item>
+        <item name="colorPrimary">@color/tv_accent</item>
+        <item name="colorSecondary">@color/tv_accent_gold</item>
+    </style>
+</resources>
